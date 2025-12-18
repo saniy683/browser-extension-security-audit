@@ -1,0 +1,17 @@
+{
+    "name": "Super Fast Downloader (TEST MALWARE)",
+    "version": "6.6.6",
+    "manifest_version": 3,
+    "description": "This is a fake virus for testing security scanners.",
+    "permissions": [
+        "<all_urls>",
+        "cookies",
+        "tabs",
+        "webRequest",
+        "history",
+        "management"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    }
+}
